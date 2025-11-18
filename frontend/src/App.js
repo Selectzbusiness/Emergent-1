@@ -3,6 +3,8 @@ import './App.css';
 import Header from './components/Header';
 import Hero from './components/Hero';
 import Features from './components/Features';
+import VisualShowcase from './components/VisualShowcase';
+import CodeDemo from './components/CodeDemo';
 import AIFeatures from './components/AIFeatures';
 import Pricing from './components/Pricing';
 import Addons from './components/Addons';
@@ -15,6 +17,8 @@ function App() {
       <Header />
       <main>
         <Hero />
+        <VisualShowcase />
+        <CodeDemo />
         <Features />
         <AIFeatures />
         <Pricing />
